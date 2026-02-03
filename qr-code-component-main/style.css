@@ -1,0 +1,35 @@
+body{
+    margin:0px;
+}
+
+.attribution { 
+    font-size: 11px; text-align: center; 
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    background: hsl(212, 45%, 89%);
+}
+
+.card{
+    width: 320px;
+    height: 499px;
+    overflow: hidden;
+    background: white;
+    padding-left: 16px;
+    padding-top:16px;
+}
+
+img{
+    height: 288px;
+    width: 288px;
+}
+
+
+
